@@ -33,7 +33,7 @@ While the Module Editor allows you to edit templates within a module, the Level 
  - View the GFF templates for instances (but not edit them, because this functionality is purposely kept to the Module Editor alone)
  - Save your changes to a new module file (for KotOR 1 modules, it will create a new file ending in .rim, and for TSL, it will replace the GIT, ARE, and IFO files in a .mod file).
 
-![](https://lachjames.github.io/KotOR-Modding-Guide/site/img/editor.png)
+![](https://lachjames.github.io/KotOR-Modding-Guide/site/img/sceneview.png)
 
 You can find more information about the Level Editor in its wiki page.
 
