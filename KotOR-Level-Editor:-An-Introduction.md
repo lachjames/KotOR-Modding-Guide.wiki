@@ -20,6 +20,8 @@ All the templates for a given module can be found in the Module Editor tool (Kot
  - Open a dialog in the dialog editor for editing
  - Save your changes to a new module file (whose filename will end in _s.rim for KotOR 1, and in .mod for TSL).
 
+![](https://lachjames.github.io/KotOR-Modding-Guide/site/img/editor.png)
+
 You can find more information about the Module Editor in its wiki page.
 
 ## Instantiating templates in the module
@@ -31,6 +33,8 @@ While the Module Editor allows you to edit templates within a module, the Level 
  - View the GFF templates for instances (but not edit them, because this functionality is purposely kept to the Module Editor alone)
  - Save your changes to a new module file (for KotOR 1 modules, it will create a new file ending in .rim, and for TSL, it will replace the GIT, ARE, and IFO files in a .mod file).
 
+![](https://lachjames.github.io/KotOR-Modding-Guide/site/img/sceneview.png)
+
 You can find more information about the Level Editor in its wiki page.
 
 # Important KLE tips
@@ -40,17 +44,25 @@ There are some things you must know about using the KLE (many of which are a fun
 # Other modding tasks
 Most of your tasks can be done via either the module editor or scene view. However, there are other things you might want to do. The KLE is intended to be a fully-featured level editor, so it supports these tasks as well (where there are not already tools for .
 
-## Editing module metadata
-You have full edit access to the .ARE and .IFO files through the metadata editor (in the menu KotOR -> Metadata Editor). The .GIT file is automatically generated for you when you save your module.
+
 
 ## Editing dialogs
 You can edit DLG files like any other GFF structure using the KLE. However, KLE comes with a visual dialog editor as well, which is intended to make creating and editing dialogs significantly easier. You can find more information about the dialog editor on its wiki page.
 
+![](https://lachjames.github.io/KotOR-Modding-Guide/site/img/dialogedit.png)
+
+## Editing module metadata
+You have full edit access to the .ARE and .IFO files through the metadata editor (in the menu KotOR -> Metadata Editor). The .GIT file is automatically generated for you when you save your module.
+
+![](https://lachjames.github.io/KotOR-Modding-Guide/site/img/metadata.png)
+
 ## Creating scripts
-The KLE does not currently support creating scripts, because there are already excellent tools for doing this. You can import these scripts into your modules, of course.
+The KLE does not currently support creating scripts, because there are already excellent tools for doing this. You will be able to import these scripts into your modules, of course (this is a high priority). For now, just add them the usual way.
 
 ## Adding models, textures, etc.
 These files don't belong in modules, and should go in the override folder instead. In the next paragraph, we discuss how this can be managed.
 
 ## Adding global templates
 Some templates are accessible to all modules; mods should place these templates into the override folder, just like models and textures. Therefore, the KLE does not do anything special with these and you should keep track of which items you place in the override folder (the easiest way to do this, although it only works in TSL, is to create a subfolder of the override folder containing all the global templates, models, etc. you require for your mod).
+
+Adding a global template editor is a high priority; for now, please just use K-GFF [(found here)](https://deadlystream.com/files/file/719-k-gff/) to edit these templates (it is very similar to the GFF editor in KLE).
