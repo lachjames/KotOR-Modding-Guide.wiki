@@ -142,43 +142,65 @@ In this section, we discuss the main template file types (all of which are store
 Templates contain starter values for almost all the describing variables of an entity. However, once the game is run, a particular instance of a template might (and probably will) have some values change; this does not change the whole template, but only the individual instance (as an analogy, if you have the same house blueprint as a neighbour, and they paint their door bright red, you'd be upset if your door suddenly changed to bright red too).
 
 ### Creatures (UTC)
+Creatures (sometimes called "characters") are, as the name suggests, 
 
 ### Doors (UTD)
+Doors, like in real life, connect two regions of space together. Some doors connect two regions within the same area (e.g. rooms), and others will move the player to a new module when using them (allowing transitions between modules).
 
 ### Encounters (UTE)
 
+
 ### Items (UTI)
 
+
 ### Merchants (UTM)
+Merchants, sometimes called "stores", sell items to, and buy items from, the PC. Some merchants have a fixed inventory (although some items in that inventory might have unlimited supply), while others - especially in TSL- might also randomly augment this fixed inventory with new gear.
 
 ### Placeables (UTP)
+Placeables are three-dimensional objects placed in an area. Types of placeables include, but are not limited to:
+ - Simple static models like chairs, speeders, etc.
+ - Static models that might be created or deleted with scripts
+ - Containers, such as footlockers and crates
+ - Interactable objects (such as the "fishy-fishy guy" from Manaan - he's not actually a creature at all, but just a placeable!)
 
 ### Sounds (UTS)
 
+
 ### Triggers (UTT)
 
+
 ### Waypoints (UTW)
+
 
 ## 5. Non-template GFF files
 These files are not GFF templates, but rather are entities of their own. These GFF files can be modified by the game engine at runtime, to update the information stored within them (this is, for example, how save games are implemented).
 
-### Area definitions (ARE)
-
 ### Dialog files (DLG)
 
-### Factions (FAC)
+
+### Area definitions (ARE)
+
 
 ### GIT files (GIT)
 
-### GUI files (GUI)
 
 ### IFO files (IFO)
 
+
+### Factions (FAC)
+
+
+### GUI files (GUI)
+
+
 ### Journal files (JRL)
+
 
 ### Path files (PTH)
 
+
 ### Resource(?) files (RES)
+Not much is known about these files, as they're only found within save-games for KotOR/TSL. I believe RES files might be generic GFF files (generic in that they can contain any structure, although the game engine will surely expect a certain structure for a given RES file). It's very unlikely you'll have to deal with these for any mods you create.
 
 ## 6. Scripting
 Scripting is a crucial part of creating nearly any non-cosmetic mod for the KotOR games. It can be daunting for newer modders, and especially for those who have never written code before, but I promise it's not as bad as it looks.
