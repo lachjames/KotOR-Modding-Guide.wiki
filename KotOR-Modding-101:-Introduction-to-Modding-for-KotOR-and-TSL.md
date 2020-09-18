@@ -369,8 +369,10 @@ KotOR and TSL are both RPGs with a very heavy story element, so it's no surprise
 ### Dialogs, DLGs and TLKs
 A dialog, in KotOR/TSL, is essentially a set of entries (things that NPCs can say) and replies (things that the PC can say), all linked together to create a dialog tree. Newer modders often find the way dialog works in KotOR/TSL confusing, because dialogs are split over two files: the structure file (DLG) and the localization file (TLK).
 
+#### The DLG file
 The DLG file contains the structural information for a given dialog (i.e. after the NPC says x, the player can say a, b, or c). This structural information is language-independent.
 
+#### The TLK file
 The TLK file, on the other hand, contains all the language-dependent information about a dialog, such as the text of the line, the name of the sound and lip sync files, etc. The DLG file refers to lines in the TLK file using "resrefs", or resource references. Essentially, the TLK file consists of thousands of different lines of dialog, and each line of dialog in a DLG file will point to a line in the TLK file (unless it doesn't, which is often the case, as we'll see below).
 
 You can actually hard-code text into the DLG file, rather than using resrefs to point to lines in the TLK file. This is very common in English-only mods (which are very common). You can actually do localisation in the DLG file itself too; however, if you plan to release your mod in multiple languages, using TSLPatcher to dynamically edit the TLK file is probably easier in the long run.
