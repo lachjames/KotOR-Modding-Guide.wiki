@@ -33,7 +33,7 @@ While the Module Editor allows you to edit templates within a module, the Level 
  - View the GFF templates for instances (but not edit them, because this functionality is purposely kept to the Module Editor alone)
  - Save your changes to a new module file (for KotOR 1 modules, it will create a new file ending in .rim, and for TSL, it will replace the GIT, ARE, and IFO files in a .mod file).
 
-![](https://lachjames.github.io/KotOR-Modding-Guide/site/img/sceneview.png)
+![](https://lachjames.github.io/KotOR-Modding-Guide/site/img/editor.png)
 
 You can find more information about the Level Editor in its wiki page.
 
@@ -42,9 +42,7 @@ There are some things you must know about using the KLE (many of which are a fun
  - You can move template instances, and rotate them, using Unity's built-in scene view tools. However, **you must not duplicate instances, or otherwise create them, in any way except via the "Add object" panel in the KLE main window**. I will check for this error at some point, or maybe even fix the underlying issues, but for now this is a requirement on the user (sorry about that, it bugs me too).
 
 # Other modding tasks
-Most of your tasks can be done via either the module editor or scene view. However, there are other things you might want to do. The KLE is intended to be a fully-featured level editor, so it supports these tasks as well (where there are not already tools for .
-
-
+Most of your tasks can be done via either the module editor or scene view. However, there are other things you might want to do. The KLE is intended to be a fully-featured level editor, so it supports these tasks as well (where there are not already tools for that task).
 
 ## Editing dialogs
 You can edit DLG files like any other GFF structure using the KLE. However, KLE comes with a visual dialog editor as well, which is intended to make creating and editing dialogs significantly easier. You can find more information about the dialog editor on its wiki page.
