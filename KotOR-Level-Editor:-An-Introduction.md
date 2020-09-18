@@ -1,4 +1,4 @@
-On this page, you can find general information about the way modding is done with the KLE. The information on this page is quite general, but you can find much more information about particular modding tasks on the other pages in this wiki.
+On this page, you can find general information about the way modding is done with the KLE. The information on this page is quite general, but you can find much more information about particular modding tasks on the other pages in this wiki. In particular, I'd draw your attention to the important tips section, which is a must-read for any new user.
 
 # General modding workflow
 The most common way to mod KotOR/TSL is by editing existing game modules (or even creating new game modules). When editing modules, it is important to clearly delineate between _templates_ and _instances_ of a template.
@@ -32,6 +32,10 @@ While the Module Editor allows you to edit templates within a module, the Level 
  - Save your changes to a new module file (for KotOR 1 modules, it will create a new file ending in .rim, and for TSL, it will replace the GIT, ARE, and IFO files in a .mod file).
 
 You can find more information about the Level Editor in its wiki page.
+
+# Important KLE tips
+There are some things you must know about using the KLE (many of which are a function of the decision to use the Unity Editor as a base):
+ - You can move template instances, and rotate them, using Unity's built-in scene view tools. However, *you must not duplicate instances, or otherwise create them, in any way except via the "Add object" panel in the KLE main window*. I will check for this error at some point, or maybe even fix the underlying issues, but for now this is a requirement on the user (sorry about that, it bugs me too).
 
 # Other modding tasks
 Most of your tasks can be done via either the module editor or scene view. However, there are other things you might want to do. The KLE is intended to be a fully-featured level editor, so it supports these tasks as well (where there are not already tools for .
