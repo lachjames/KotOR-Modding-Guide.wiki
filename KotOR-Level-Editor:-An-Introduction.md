@@ -1,4 +1,5 @@
 # Introduction to the KotOR Level Editor (KLE)
+On this page, you can find general information about the way modding is done with the KLE. The information on this page is quite general, but you can find much more information about particular modding tasks on the other pages in this wiki.
 
 ## General modding workflow
 The most common way to mod KotOR/TSL is by editing existing game modules (or even creating new game modules). When editing modules, it is important to clearly delineate between _templates_ and _instances_ of a template.
