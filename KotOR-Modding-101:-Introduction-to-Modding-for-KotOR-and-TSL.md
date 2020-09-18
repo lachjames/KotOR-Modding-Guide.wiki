@@ -364,18 +364,36 @@ int StartingConditional() {
 This is a significant point of discussion in "KotOR Modding 301", which I suggest reading after this tutorial, and maybe after creating some simple mods first. It goes into much more detail about how the game engine works behind the scenes. For now, we are going to basically consider NSS scripts "magic".
 
 ## 7. Dialog
-KotOR and TSL are both RPGs with a very heavy story element, so it's no surprise that one of the main focuses of many larger mods is to create stories.
+KotOR and TSL are both RPGs with a very heavy story element, so it's no surprise that one of the main focuses of many larger mods is to create stories. These stories are generally conveyed to the player through the use of dialog, and KotOR/TSL therefore have quite powerful dialog engines.
 
-### DLGs and TLKs
+### Dialogs, DLGs and TLKs
+A dialog, in KotOR/TSL, is essentially a set of entries (things that NPCs can say) and replies (things that the PC can say), all linked together to create a dialog tree. Newer modders often find the way dialog works in KotOR/TSL confusing, because dialogs are split over two files: the structure file (DLG) and the localization file (TLK).
 
-### Editing a dialog
+The DLG file contains the structural information for a given dialog (i.e. after the NPC says x, the player can say a, b, or c). This structural information is language-independent.
 
-### Creating new dialogs
+The TLK file, on the other hand, contains all the language-dependent information about a dialog, such as the text of the line, the name of the sound and lip sync files, etc. The DLG file refers to lines in the TLK file using "resrefs", or resource references. Essentially, the TLK file consists of thousands of different lines of dialog, and each line of dialog in a DLG file will point to a line in the TLK file (unless it doesn't, which is often the case, as we'll see below).
+
+You can actually hard-code text into the DLG file, rather than using resrefs to point to lines in the TLK file. This is very common in English-only mods (which are very common). You can actually do localisation in the DLG file itself too; however, if you plan to release your mod in multiple languages, using TSLPatcher to dynamically edit the TLK file is probably easier in the long run.
+
+### Creating and editing a DLG
+DLG files are stored in GFF format, and contain structural information about a given dialog tree. There are several custom tools for editing DLG files, including:
+
+ - DLG Editor, which has been the tool used for editing dialogs for years.
+ - KotOR Tool comes with a dialog editor, but it's generally better to use one of the other tools if you can.
+ - The KotOR Dialog Editor (a visual editor developed by me, but I recommend using the KLE instead as it's much better).
+ - The KLE's built-in dialog editor, which is the tool I recommend you use if you are building your mod with the KLE.
+
+### Editing the TLK
+The TLK file (notice I said "*the*" TLK file, as there is only one per game) contains a list of all dialog lines spoken in the game, containing the text spoken, the sound and lip sync files, etc. The file is stored in GFF format, just like DLG files.
+
+Each language the game is developed for has its own TLK file. Sometimes, for certain languages, there can be more than one TLK file to accommodate differences in how the language works (I only speak English so I'm not entirely sure about how this works, to be honest). For now, let's assume there's only one TLK file.
+
+You can use TSLPatcher to dynamically insert dialog lines into the TLK file while installing a mod. Eventually, KLE will support generating TSLPatcher definitions, but unfortunately this is a manual process for now.
 
 ### Changing the game state through dialogs
+
 
 ### Using the KotOR Level Editor's Built-in Dialog Editor
 The above steps for creating and editing dialogs can be a bit overwhelming for newer modders, and even for very experienced modders it can take some time (as well as a bit of trial and error) to get dialogs working properly. Fortunately, the KotOR Level Editor (KLE) has a built-in visual dialog editor that can abstract away much of the complexities of creating and editing dialogs.
 
 You can see information on how to use the KLE dialog editor on the "Using the Level Editor" page on this wiki.
-
