@@ -1,7 +1,6 @@
-# Introduction to the KotOR Level Editor (KLE)
 On this page, you can find general information about the way modding is done with the KLE. The information on this page is quite general, but you can find much more information about particular modding tasks on the other pages in this wiki.
 
-## General modding workflow
+# General modding workflow
 The most common way to mod KotOR/TSL is by editing existing game modules (or even creating new game modules). When editing modules, it is important to clearly delineate between _templates_ and _instances_ of a template.
 
 A template is a blueprint for a certain game object, and is contained in GFF format in its own file (within the module archive). For example, any creature in a module would be described with a template with the extension ".utc". UTC templates describe all the information the game engine needs to know about a particular type of creature. Almost object in the game, except for the static models in the scene (such as furniture, walls, the floor, etc.) are described in templates.
@@ -14,7 +13,7 @@ With all this in mind, creating most mods consists of two main tasks:
  - Creating and editing templates
  - Instantiating templates in the module
 
-### Creating and editing templates
+## Creating and editing templates
 All the templates for a given module can be found in the Module Editor tool (KotOR -> Module Editor). This tool allows you to:
  - Open modules for editing
  - Edit any template inside that module
@@ -23,7 +22,7 @@ All the templates for a given module can be found in the Module Editor tool (Kot
 
 You can find more information about the Module Editor in its wiki page.
 
-### Instantiating templates in the module
+## Instantiating templates in the module
 While the Module Editor allows you to edit templates within a module, the Level Editor allows you to instantiate and position these objects within your module. With this tool, you can:
  - Instantiate templates
  - Delete instances of templates
@@ -34,20 +33,20 @@ While the Module Editor allows you to edit templates within a module, the Level 
 
 You can find more information about the Level Editor in its wiki page.
 
-## Other modding tasks
+# Other modding tasks
 Most of your tasks can be done via either the module editor or scene view. However, there are other things you might want to do. The KLE is intended to be a fully-featured level editor, so it supports these tasks as well (where there are not already tools for .
 
-### Editing module metadata
+## Editing module metadata
 You have full edit access to the .ARE and .IFO files through the metadata editor (in the menu KotOR -> Metadata Editor). The .GIT file is automatically generated for you when you save your module.
 
-### Editing dialogs
+## Editing dialogs
 You can edit DLG files like any other GFF structure using the KLE. However, KLE comes with a visual dialog editor as well, which is intended to make creating and editing dialogs significantly easier. You can find more information about the dialog editor on its wiki page.
 
-### Creating scripts
+## Creating scripts
 The KLE does not currently support creating scripts, because there are already excellent tools for doing this. You can import these scripts into your modules, of course.
 
-### Adding models, textures, etc.
+## Adding models, textures, etc.
 These files don't belong in modules, and should go in the override folder instead. In the next paragraph, we discuss how this can be managed.
 
-### Adding global templates
+## Adding global templates
 Some templates are accessible to all modules; mods should place these templates into the override folder, just like models and textures. Therefore, the KLE does not do anything special with these and you should keep track of which items you place in the override folder (the easiest way to do this, although it only works in TSL, is to create a subfolder of the override folder containing all the global templates, models, etc. you require for your mod).
