@@ -13,6 +13,7 @@
 <details>
 <summary>KotOR Level Editor</summary>
 
+ - [[KotOR Level Editor: An Introduction]]
  - [[KotOR Level Editor: Creating a Module]]
  - [[KotOR Level Editor: Opening an Existing Module]]
  - [[KotOR Level Editor: Creating a New Template]]
