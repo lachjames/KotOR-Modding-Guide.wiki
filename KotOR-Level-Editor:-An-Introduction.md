@@ -28,8 +28,7 @@ You can find more information about the Module Editor in its wiki page.
 While the Module Editor allows you to edit templates within a module, the Level Editor allows you to instantiate and position these objects within your module. With this tool, you can:
  - Instantiate templates
  - Delete instances of templates
- - Position your instances
- - Rotate your instances
+ - Position and rotate your instances visually in 3D space
  - View the GFF templates for instances (but not edit them, because this functionality is purposely kept to the Module Editor alone)
  - Save your changes to a new module file (for KotOR 1 modules, it will create a new file ending in .rim, and for TSL, it will replace the GIT, ARE, and IFO files in a .mod file).
 
