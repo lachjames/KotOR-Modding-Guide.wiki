@@ -70,6 +70,9 @@ You have full edit access to the .ARE and .IFO files through the metadata editor
 
 ![](https://lachjames.github.io/KotOR-Modding-Guide/site/img/metadata.png)
 
+## Editing layout files
+Currently, editing LYT (layout) files is not supported. This is a very high priority, but for now the tool should be used for placing items in modules (which is generally the most time-consuming step anyway).
+
 ## Creating scripts
 The KLE does not currently support creating scripts, because there are already excellent tools for doing this. You will be able to import these scripts into your modules, of course (this is a high priority). For now, just add them the usual way.
 
