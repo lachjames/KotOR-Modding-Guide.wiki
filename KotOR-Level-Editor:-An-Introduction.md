@@ -36,6 +36,23 @@ While the Module Editor allows you to edit templates within a module, the Level 
 
 You can find more information about the Level Editor in its wiki page.
 
+## Saving your modules
+The instructions for saving a complete module definition (including the .git, .are, and .ifo files, the .lyt file, and all templates, scripts, and dialogs) is slightly different for KotOR vs TSL. **The appropriate archive types will be automatically chosen for you based on which game you have selected in the settings window, so most of the steps are the same for both games.**
+
+### Saving a KotOR Module
+In KotOR, modules consist of *modulename.rim* and *modulename_s.rim*, with the former containing the module metadata (including template instances in the .git, as well as other data in the .are and .ifo files). They also require a layout (LYT) file (but this can go in the override folder and is therefore generated separately).
+
+1. Save your new/edited/existing templates using the Module Editor, using the "Save Module" button. This will save the module data *modulename_s.rim*.
+2. Save your level design and template instances by clicking "Save Module" in the Instance Editor. This will save the module metadata to *modulename.rim*.
+3. Click "Save Layout" to save a .lyt file
+
+### Saving a TSL Module
+Saving modules for TSL is almost the same, but requires an extra step since all the files (except the .lyt file) go straight into the .mod file. So, the process is:
+
+1. Save your new/edited/existing templates using the Module Editor. This will save the module data to a *modulename.mod*.
+2. Save your level design and template instances by clicking "Save Module" in the Instance Editor. A dialog will open asking you to for a .mod file to save the module information into; select the module you created in step 1 (*modulename.mod*) and continue; note that this will not edit the module from step 1, but will instead create a new .mod file (as a general rule, the KLE never overwrites any file unless it absolutely has to, for safety reasons).
+3. Click "Save Layout" to save a .lyt file
+
 # Important KLE tips
 There are some things you must know about using the KLE (many of which are a function of the decision to use the Unity Editor as a base):
  - You can move template instances, and rotate them, using Unity's built-in scene view tools. However, **you must not duplicate instances, or otherwise create them, in any way except via the "Add object" panel in the KLE main window**. I will check for this error at some point, or maybe even fix the underlying issues, but for now this is a requirement on the user (sorry about that, it bugs me too).
