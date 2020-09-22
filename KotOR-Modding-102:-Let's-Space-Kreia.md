@@ -1,7 +1,7 @@
 **Note: There are minor spoilers for TSL in this guide. But honestly, please play the games before modding them, as they're awesome :)**
 
 # Introduction
-Let's face it - Kreia can be a bit... abrasive at times. The PC threatens to dump her as soon as they get off Peragus, but we never actually had the chance to _act_ on this threat... until now. In this tutorial, we're going to make a mod that allows us to throw Kreia out the airlock. We'll keep it simple for now, and avoid complex things like camera movements and quests.
+Let's face it - at the best of times, Kreia can be abrasive. The PC threatens to dump her as soon as they get off Peragus, but we never actually had the chance to _act_ on this threat... until now. In this tutorial, we're going to make a mod that allows us to throw Kreia out the airlock. We'll keep it simple for now, and avoid complex things like camera movements and quests.
 
 There is a collection of save games on DeadlyStream, which I recommend downloading. Make sure you load a save from before you first enter the Ebon Hawk (so right before leaving Peragus is your best bet).
 
