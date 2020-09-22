@@ -7,12 +7,14 @@ There is a collection of save games on DeadlyStream, which I recommend downloadi
 
 ## What we're going to do
 The mod will be quite straightforward and linear, and will work as follows:
- 1. The PC will start a dialog with Kreia, and threaten to throw her out the airlock.
- 2. Kreia will warn the PC that they should not make threats unless they have the backbone to act on them.
- 3. If the player decides to back their threat with actions, Atton, Kreia, and the PC gather at the airlock
- 4. The player, and Atton, say some "goodbyes".
- 5. The player has a final chance to spare her: 
+1. The PC will start a dialog with Kreia, and threaten to throw her out the airlock.
+2. Kreia will warn the PC that they should not make threats unless they have the backbone to act on them.
+3. If the player decides to back their threat with actions, Atton, Kreia, and the PC gather at the airlock
+4. The player, and Atton, say some "goodbyes".
+5. The player has a final chance to spare her: 
+    
     a. If they spare her, they will lose influence with Kreia for their lack of backbone.
+
     b. If they go through with it, they will receive a notification that they have lost influence with Kreia (as killing a person is wont to do). They will then die shortly after, due to the life link between the PC and Kreia.
 
 ## Features we're going to leave until Modding 202:
