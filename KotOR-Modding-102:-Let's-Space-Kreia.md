@@ -25,9 +25,9 @@ The mod will be quite straightforward and linear, and will work as follows:
 We will have to accomplish the following:
  - Edit Kreia's dialog on the Ebon Hawk, adding the option to threaten her with an old-fashioned spacing
  - Create a new dialog for the spacing scene
- - Create markers for all the players
- - Make sure we only play dialog from characters who are on the Ebon Hawk (for example, if the spacing is triggered right after Peragus, we shouldn't find HK in the party unless he's been cheated in).
- - 
+ - Create markers for Kreia, Atton, and the PC where they should spawn at the start of the spacing scene
+ - Create scripts to spawn the characters at the start of the scene
+ - Create a script to lower player influence with Kreia, and then (on a delayed timer) kill the PC at the end of the scene
 
 # Step 1: Editing Kreia's dialog
 
@@ -41,7 +41,7 @@ We will have to accomplish the following:
 # Step 4: Moving them into position at the start of the spacing scene
 
 
-# Step 5: Killing the PC
+# Step 5: Losing influence with Kreia (oh, and killing the PC)
 
 
 # Step 6: Enjoying our handiwork
