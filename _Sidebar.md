@@ -2,7 +2,7 @@
 <summary>KotOR Modding</summary>
 
  - [[KotOR Modding 101: Introduction to Modding for KotOR and TSL]]
- - [[KotOR Modding 102: Let's Make a (Simple) Mod!]]
+ - [[KotOR Modding 102: Let's Space Kreia]]
  - [[KotOR Modding 201: Intermediate KotOR Modding]]
  - [[KotOR Modding 202: Let's Make a Complex Mod]]
  - [[KotOR Modding 301: Advanced KotOR Modding]]
