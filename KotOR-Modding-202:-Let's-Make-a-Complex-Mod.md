@@ -35,7 +35,11 @@ Creating the NPC will involve:
 
 ### Creating a new questline
 We will create a quest, "Sacrifices to the Gaping Maw", which will involve finding NPCs in Tatooine and convincing them to meet you at the Tatooine temple. The following targets will be available for sacrifice:
- - The Chieftain of the Sand People (you can convince him that there are more Krayt Dragon Pearls
+ - The Chieftain of the Sand People (you can convince them that there are more Krayt Dragon Pearls).
+ - The Jawa leader (you can _mention_ that you found a large stash of valuable droid parts in the temple, and that you couldn't carry it all back with you).
+ - Sharina Fizark, the woman who is selling the Wraid Plate (you can tell her that you've found a stash of loot at the temple, and need someone to help you carry it back - you promise her credits for her troubles).
+ - Czerka Protocol Officer (you can tell them that you've found signs of valuable minerals in the Krayt Dragon's Lair, and that you believe it could be a nice place for Czerka to set up a mining operation).
+ - Griff (you can send him a message saying that you've found a cache of ancient Rakatan wine, aged for 10,000 years, and that you want a business partner).
 
 The quest will involve the following phases:
 
@@ -55,4 +59,3 @@ We will create some nice rewards for the player. The first three sacrifices to t
      - An ancient Rakatan Battlesaber, which gives +5 to strength but -5 to wisdom.
 
 After the third sacrifice, the player will instead receive attribute bonuses for each sacrifice to the pit.
-
