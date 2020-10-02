@@ -125,11 +125,11 @@ This archive contains only three files (all of which are in GFF format):
 #### 101PER_s.rim
 This file contains all the content from the base game for a particular module. In both games, this includes all templates specific to the module (that is, templates which are not already present in the "data/templates.bif" archive, which I call "global templates"). It also contains all scripts specific to the module, and (in KotOR 1 only) the dialogs specific to that module as well (in TSL, the dialogs get their own ERF archive, discussed below).
 
-#### 101PER_dlg.erf (TSL Only)
-This is an archive containing all the DLG files used by a given module, archived in ERF format.
-
-#### 101PER.mod (TSL Only)
+#### 101PER.mod
 This is an archive in ERF format, which contains _overrides_ for the files in the other three archives. These .mod files don't come with the base game, but they are used by both official game patches and mods (so, depending on which version of the game you get, there may or may not be .mod files for some modules). These .mod files act as a "personal override folder" for a particular module, and will override any items in the other archives with the same name (but it is still superseded by the override folder; TODO: check this?).
+
+#### 101PER_dlg.erf (I’ve only ever seen this used in TSL)
+This is an archive containing all the DLG files used by a given module, archived in ERF format.
 
 #### Layout files
 Modules also have a layout file associated with them, which contains the names and positions of the rooms in a given module. These layouts are stored separately to the other files for a given module (aka not in the modules folder, but rather in the BIF archive Layouts.bif, found in the data folder). 
